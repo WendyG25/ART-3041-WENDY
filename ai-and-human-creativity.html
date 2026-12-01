@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>The Human Behind AI | ART 3041</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=DM+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet"/><style>
+    :root {
+      --bg: #FFF8FB;
+      --surface: #FFFDFD;
+      --soft: #FBEAF2;
+      --text: #6D4A7D;
+      --secondary: #6D4A7D;
+      --accent: #B88AE6;
+      --hover: #B09AF0;
+      --border: #E6D8F3;
+      --glitter: #F8E9FF;
+      --gold: #E8D6A7;
+      --blue: #B7D7EA;
+      --blue-soft: #CFE6F3;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      min-width: 320px;
+      margin: 0;
+      overflow-x: hidden;
+      color: var(--text);
+      background: radial-gradient(circle at 15% 10%, #FBEAF2 0, transparent 35%),
+                  radial-gradient(circle at 90% 85%, #EFEAFF 0, transparent 38%), var(--bg);
+      font: 300 17px/1.6 "DM Sans Light", "DM Sans", sans-serif;
+    }
+    h1, h2, h3 {
+      font-family: "Daith Big Medium Italic", Georgia, serif;
+      font-style: italic;
+      font-weight: 500;
+      line-height: 1.15;
+    }
+    a { color: #7864B3; text-underline-offset: 4px; }
+    :focus-visible { outline: 3px solid #8C74D6; outline-offset: 4px; }
+
+    .sparkles {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      opacity: .22;
+      background-image: radial-gradient(#B09AF0 1px, transparent 1.4px),
+                        radial-gradient(#fff 1px, transparent 1.4px),
+                        radial-gradient(#E8D6A7 1.3px, transparent 1.6px);
+      background-size: 157px 173px, 211px 191px, 251px 227px;
+      background-position: 18px 31px, 86px 72px, 140px 18px;
+      animation: float 38s linear infinite;
+    }
+    @keyframes float { to { transform: translateY(-95px); } }
+    .ornament {
+      position: absolute;
+      z-index: 0;
+      color: var(--accent);
+      opacity: .5;
+      pointer-events: none;
+      font-size: 68px;
+      line-height: 1;
+    }
+    .ornament.one { color: var(--gold); opacity: .85; top: 18px; left: 3%; }
+    .ornament.two { color: var(--gold); opacity: .85; top: 380px; right: 2%; font-size: 92px; }
+    .ornament.three { top: 1050px; left: 1%; font-size: 56px; }
+
+    main { position: relative; z-index: 1; max-width: 1240px; margin: 0 auto; padding: 56px 48px 90px; }
+    .back { display: inline-block; margin-bottom: 48px; font-size: 14px; }
+    .hero { text-align: center; max-width: 830px; margin: 0 auto 53px; }
+    .kicker { margin: 0 0 12px; color: var(--secondary); letter-spacing: .17em; text-transform: uppercase; font-size: 14px; }
+    h1 { margin: 0; font-size: clamp(52px, 7vw, 80px); color: var(--text); }
+    .intro { max-width: 690px; margin: 17px auto 20px; font-size: 18px; }
+    .hero-orn { color: var(--gold); letter-spacing: .42em; font-size: 19px; }
+
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 32px; }
+    .card {
+      position: relative;
+      min-width: 0;
+      padding: 30px;
+      border: 2px solid var(--border);
+      border-radius: 17px;
+      background: rgba(255,253,253,.91);
+      box-shadow: 0 12px 35px rgba(160,135,185,.07);
+    }
+    .card:nth-child(2), .card:nth-child(3) { background: rgba(251,234,242,.62); }
+    .corner { position: absolute; color: var(--gold); font-size: 15px; font-style: normal; line-height: 1; }
+    .tl { top: 10px; left: 12px; } .tr { top: 10px; right: 12px; }
+    .bl { bottom: 10px; left: 12px; } .br { bottom: 10px; right: 12px; }
+    .head { display: flex; align-items: baseline; gap: 17px; padding-bottom: 17px; border-bottom: 1.5px solid var(--accent); }
+    .num { color: #866FBE; font-size: 14px; letter-spacing: .12em; }
+    h2 { margin: 0; font-size: clamp(28px, 3vw, 38px); }
+    .visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 265px;
+      margin: 23px 0 19px;
+      padding: 22px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      border-radius: 13px;
+      background: linear-gradient(140deg, #FBEAF2, #F8F1FF 56%, #FFFDFD);
+    }
+    .label { color: #806AB9; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; }
+    .card p { margin: 8px 0 0; }
+    .card ul { margin: 9px 0 0; padding-left: 1.15em; }
+    .card li + li { margin-top: 4px; }
+    .card code { font-size: .9em; color: #6B589F; }
+
+    .mini-page { width: 86%; max-width: 345px; background: var(--surface); border: 1.5px solid var(--border); border-radius: 10px; padding: 10px; transform: rotate(-3deg); box-shadow: 8px 12px 0 rgba(199,184,244,.22); }
+    .mini-hero { height: 100px; padding: 13px; text-align: right; color: var(--text); font: italic 500 21px "Daith Big Medium Italic", Georgia, serif; background: linear-gradient(125deg, #F7DDE9, #F5EDFF, #EEE4FD); border-radius: 5px; }
+    .mini-caption { margin: 12px 0 8px; text-align: center; font: italic 500 19px "Daith Big Medium Italic", Georgia, serif; }
+    .mini-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; }
+    .mini-grid span { height: 26px; border: 1.5px solid var(--accent); border-radius: 7px; }
+
+    .palette-visual { flex-direction: column; align-items: stretch; gap: 22px; }
+    .palette { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px 16px; width: 100%; max-width: 320px; margin: 0 auto; }
+    .palette div { min-width: 0; text-align: center; font-size: 12px; }
+    .palette i { display: block; width: 42px; margin: 0 auto; aspect-ratio: 1; border: 1.5px solid var(--border); border-radius: 50%; box-shadow: 0 5px 14px rgba(160,135,185,.09); }
+    .palette span { display: block; margin-top: 5px; overflow-wrap: anywhere; }
+
+    .type-sample { text-align: center; }
+    .type-sample strong { display: block; color: var(--text); font: italic 500 clamp(42px,5vw,65px)/1.05 "Daith Big Medium Italic",Georgia,serif; }
+    .type-sample span { display: block; margin-top: 15px; color: var(--secondary); font-size: 16px; }
+    .type-sample em { display: block; margin-top: 14px; font-style: normal; letter-spacing: .22em; color: var(--hover); }
+
+    .button-sample { width: min(100%, 290px); }
+    .button-sample a { display: block; min-height: 56px; padding: 16px 24px; border: 1.5px solid var(--accent); border-radius: 14px; color: #7662AE; background: transparent; text-decoration: none; transition: color 300ms, border-color 300ms, background-color 300ms, opacity 300ms; }
+    .button-sample a + a { margin-top: 12px; }
+    .button-sample:hover a:not(:hover) { opacity: .68; }
+    .button-sample a:hover { color: #614C9B; border-color: var(--hover); background: #F8F2FF; text-decoration: underline; }
+
+    .home-navigation { margin: 65px auto 0; text-align: center; }
+    .home-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 56px;
+      padding: 16px 28px;
+      border: 1.5px solid var(--accent);
+      border-radius: 14px;
+      color: var(--text);
+      background: var(--surface);
+      text-decoration: none;
+      transition: background-color 300ms, border-color 300ms;
+    }
+    .home-button:hover { background: var(--soft); border-color: var(--hover); text-decoration: underline; }
+
+    @media (max-width: 1023px) { main { padding-left: 32px; padding-right: 32px; } }
+    @media (max-width: 767px) {
+      body { font-size: 16px; }
+      main { padding: 24px 16px 70px; }
+      .back { margin-bottom: 38px; }
+      .hero { margin-bottom: 36px; }
+      .intro { font-size: 16px; }
+      .grid { gap: 16px 12px; }
+      .card { padding: 19px 13px; }
+      .head { display: block; }
+      .visual { min-height: 175px; padding: 9px; }
+      .mini-page { width: 100%; }
+      .mini-hero { height: 70px; font-size: 14px; }
+      .mini-caption { font-size: 14px; }
+      .palette { grid-template-columns: repeat(3, 1fr); gap: 10px 5px; }
+      .palette div { font-size: 9px; }
+      .palette i { width: 30px; margin: auto; }
+      .type-sample strong { font-size: 34px; }
+      .button-sample a { padding: 15px 8px; }
+    }
+    @media (max-width: 339px) { .grid { grid-template-columns: 1fr; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .sparkles { animation: none; } * { transition-duration: .01ms !important; } }
+  
+main{max-width:1100px}.hero{margin-bottom:38px}.hero-orn{display:flex;align-items:center;gap:18px;margin:24px auto 0}.hero-orn:before,.hero-orn:after{content:'';height:1px;flex:1;background:linear-gradient(90deg,transparent,#CBBBEA,#EBC1D2)}.hero-orn:after{transform:scaleX(-1)}.reading-art{max-width:680px;margin:0 auto 38px;text-align:center}.reading-art img{display:block;width:100%;height:auto;max-height:360px;object-fit:contain;background:#FFFDFD;border:7px solid #FFFDFD;outline:1.5px solid #D9C7F1;border-radius:14px;box-shadow:0 10px 28px #9b78b51a}.reading-art figcaption{font-size:12px;margin:12px auto;color:#786787}.grid{grid-template-columns:1fr;max-width:900px;margin:auto;gap:26px}.card{padding:32px 38px}.card:after{content:'';position:absolute;inset:6px;border:1px solid #E6D8F3;border-radius:12px;pointer-events:none}.head{margin-bottom:18px;border-color:#D9C7F1}.num{font:italic 500 26px Georgia,serif;color:#A48CC2}.card p{line-height:1.8;margin:13px 0 0}.source{text-align:center;margin:30px auto 0;font-size:14px}.source .label{display:block;margin-bottom:5px}.home-navigation{margin-top:30px}.page-footer{text-align:center;font-size:12px;margin-top:24px}.ornament{position:fixed}.ornament.three{top:auto;bottom:10%}.ornament.two{top:45%}@media(max-width:767px){main{padding:25px 18px 55px}.hero h1{font-size:clamp(38px,10vw,58px)}.card{padding:24px 22px}.head{display:flex;gap:12px}.grid{gap:18px}.ornament{display:none}.hero-orn{letter-spacing:3px;gap:9px}}
+</style><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;500&amp;display=swap" rel="stylesheet"/></head><body><div aria-hidden="true" class="sparkles"></div><div aria-hidden="true" class="ornament one">✿</div><div aria-hidden="true" class="ornament two">✧</div><div aria-hidden="true" class="ornament three">❀</div><main><a class="back" href="index.html">← Back to Work</a><header class="hero"><div class="kicker">ART 3041 · Reading Response</div><h1>The Human Behind AI</h1><p class="intro">A reflection on Jaron Lanier’s “OY, A.I.”</p><div aria-hidden="true" class="hero-orn">✦ · ✿ · ✧ · ✦</div></header><figure class="reading-art"><img alt="Detail of two outstretched hands nearly touching in Michelangelo’s Creation of Adam" height="299" src="https://upload.wikimedia.org/wikipedia/commons/3/39/Creation_of_Adam_%28Michelangelo%29_Detail.jpg" width="400"/><figcaption>Michelangelo Buonarroti, <em>The Creation of Adam</em> (detail), c. 1511. Sistine Chapel fresco.<br/>Image source: <a href="https://commons.wikimedia.org/wiki/File:Creation_of_Adam_(Michelangelo)_Detail.jpg" rel="noopener noreferrer" target="_blank">Wikimedia Commons</a> · Public domain.</figcaption></figure><section aria-label="Reading response" class="grid"><article class="card"><i aria-hidden="true" class="corner tl">✦</i><i aria-hidden="true" class="corner tr">✧</i><i aria-hidden="true" class="corner bl">❀</i><i aria-hidden="true" class="corner br">✦</i><div class="head"><span class="num">01</span><h2>Understanding AI as collaboration</h2></div><div class="label">Article summary</div><p>In “OY, A.I.,” Jaron Lanier presents his perspective on artificial intelligence, arguing that AI is a form of social collaboration that combines existing human knowledge and creativity. He criticizes society for treating technology as a supernatural force capable of solving every problem or destroying humanity. The article connects attitudes toward technology with religious devotion, using the popularity of NFTs in 2022 and unrealistic expectations about AI’s capabilities as examples.</p><p>Lanier warns that inexpensive, artificially generated content can undermine society’s ability to determine what is authentic, creating challenges for many industries. He emphasizes the importance of giving credit to human contributors and warns against blindly worshipping something humans have created. His main argument is not that we should abandon AI, but that we should prioritize individual contributions and adopt a more human-centered approach to technology.</p></article><article class="card"><i aria-hidden="true" class="corner tl">✦</i><i aria-hidden="true" class="corner tr">✧</i><i aria-hidden="true" class="corner bl">❀</i><i aria-hidden="true" class="corner br">✦</i><div class="head"><span class="num">02</span><h2>The future of human creativity</h2></div><div class="label">Personal reflection</div><p>I agree with Lanier’s argument that recognizing individual contributions is highly important and that AI should support and expand human creativity rather than replace it. Although AI can generate visual content and text, human decisions should remain essential in establishing the concept, creative direction, and purpose of a project.</p><p>The article makes me curious about the future of AI and whether it will eventually replace human creativity or whether individual contributions will continue to play a significant role.</p></article></section><aside class="source"><span class="label">Original reading</span>Jaron Lanier · Tablet Magazine<br/><a href="https://www.tabletmag.com/sections/news/articles/oy-ai-jaron-lanier" rel="noopener noreferrer" target="_blank">Read “OY, A.I.”</a></aside><div class="home-navigation"><a class="home-button" href="index.html">Back to Work</a></div><footer class="page-footer">Wendy Gao · A.I. for Designers · Fall 2026</footer></main></body></html>

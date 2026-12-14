@@ -1,0 +1,343 @@
+[
+  {
+    "original": "GrandBuilding.png",
+    "asset": "assets/architecture/exterior.webp",
+    "category": "architecture",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 440828
+  },
+  {
+    "original": "GrandBuildingOpened.png",
+    "asset": "assets/architecture/dollhouse.webp",
+    "category": "architecture",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 439416
+  },
+  {
+    "original": "GrandBuildingCeiling.png",
+    "asset": "assets/architecture/rooftop.webp",
+    "category": "architecture",
+    "width": 1672,
+    "height": 941,
+    "bytes": 316388
+  },
+  {
+    "original": "GrandBuildingLobby.png",
+    "asset": "assets/architecture/lobby.webp",
+    "category": "architecture",
+    "width": 1672,
+    "height": 941,
+    "bytes": 369302
+  },
+  {
+    "original": "BakerInterior(1).png",
+    "asset": "assets/apartments/01-baker.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 341948
+  },
+  {
+    "original": "Baker.png",
+    "asset": "assets/residents/01-baker.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 121400
+  },
+  {
+    "original": "CollegeStudentInterior(1).png",
+    "asset": "assets/apartments/02-college-student.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 353774
+  },
+  {
+    "original": "CollegeStudent.png",
+    "asset": "assets/residents/02-college-student.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 118928
+  },
+  {
+    "original": "ArtistInterior(1).png",
+    "asset": "assets/apartments/03-visual-artist.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 458886
+  },
+  {
+    "original": "Artist(1).png",
+    "asset": "assets/residents/03-visual-artist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 204538
+  },
+  {
+    "original": "GraphicDesignerInterior(2).png",
+    "asset": "assets/apartments/04-graphic-designer.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 347058
+  },
+  {
+    "original": "GraphicDesigner.png",
+    "asset": "assets/residents/04-graphic-designer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 119032
+  },
+  {
+    "original": "AccoutantInterior(2).png",
+    "asset": "assets/apartments/05-accountant.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 301032
+  },
+  {
+    "original": "Accountant(1).png",
+    "asset": "assets/residents/05-accountant.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 77188
+  },
+  {
+    "original": "FloristInterior(1).png",
+    "asset": "assets/apartments/06-florist.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 435870
+  },
+  {
+    "original": "Florist.png",
+    "asset": "assets/residents/06-florist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 109246
+  },
+  {
+    "original": "MusicianInterior(1).png",
+    "asset": "assets/apartments/07-musician.webp",
+    "category": "apartment",
+    "width": 1671,
+    "height": 941,
+    "bytes": 395332
+  },
+  {
+    "original": "Musician.png",
+    "asset": "assets/residents/07-musician.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 107716
+  },
+  {
+    "original": "ArchitectInterior(2).png",
+    "asset": "assets/apartments/08-architect.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 365260
+  },
+  {
+    "original": "Architect(1).png",
+    "asset": "assets/residents/08-architect.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 90130
+  },
+  {
+    "original": "PhotographerInterior(1).png",
+    "asset": "assets/apartments/09-street-photographer.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 422484
+  },
+  {
+    "original": "photographer.png",
+    "asset": "assets/residents/09-street-photographer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 93434
+  },
+  {
+    "original": "BotanistInterior(1).png",
+    "asset": "assets/apartments/10-botanist.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 415318
+  },
+  {
+    "original": "Botanist.png",
+    "asset": "assets/residents/10-botanist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 108912
+  },
+  {
+    "original": "FashionDesignerInterior.png",
+    "asset": "assets/apartments/11-fashion-designer.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 410060
+  },
+  {
+    "original": "FashionDesigner.png",
+    "asset": "assets/residents/11-fashion-designer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 106060
+  },
+  {
+    "original": "WriterInterior.png",
+    "asset": "assets/apartments/12-writer.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 532994
+  },
+  {
+    "original": "Writer.png",
+    "asset": "assets/residents/12-writer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 98742
+  },
+  {
+    "original": "GraphicDesignerInterior(1).png",
+    "duplicate_of": "GraphicDesignerInterior(2).png",
+    "note": "Identical SHA-256; not duplicated in package."
+  },
+  {
+    "original": "ElevatorButton.png",
+    "asset": "assets/lobby/panel.webp",
+    "category": "lobby",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 270268
+  },
+  {
+    "original": "NoticeBoard.png",
+    "asset": "assets/lobby/board.webp",
+    "category": "lobby",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 443594
+  },
+  {
+    "original": "lobby-mailboxes-closed(1).png",
+    "asset": "assets/lobby/mailboxes.webp",
+    "category": "lobby",
+    "width": 829,
+    "height": 689,
+    "bytes": 141866
+  },
+  {
+    "original": "lobby-mailbox-open(1).png",
+    "asset": "assets/lobby/mailbox-open.webp",
+    "category": "lobby",
+    "width": 596,
+    "height": 395,
+    "bytes": 61374
+  },
+  {
+    "original": "lobby-envelope-botanical(1).png",
+    "asset": "assets/lobby/botanical.webp",
+    "category": "lobby",
+    "width": 499,
+    "height": 310,
+    "bytes": 42442
+  },
+  {
+    "original": "lobby-envelope-airmail(1).png",
+    "asset": "assets/lobby/airmail.webp",
+    "category": "lobby",
+    "width": 506,
+    "height": 310,
+    "bytes": 46056
+  },
+  {
+    "original": "lobby-envelope-wax-seal(1).png",
+    "asset": "assets/lobby/wax.webp",
+    "category": "lobby",
+    "width": 467,
+    "height": 316,
+    "bytes": 40190
+  },
+  {
+    "original": "lobby-parcel(1).png",
+    "asset": "assets/lobby/parcel.webp",
+    "category": "lobby",
+    "width": 555,
+    "height": 433,
+    "bytes": 78662
+  },
+  {
+    "original": "lobby-newspaper(1).png",
+    "asset": "assets/lobby/newspaper.webp",
+    "category": "lobby",
+    "width": 746,
+    "height": 414,
+    "bytes": 93406
+  },
+  {
+    "original": "ComputerClosed.png",
+    "asset": "assets/objects/laptop-closed.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 132176
+  },
+  {
+    "original": "ComputerBlackScreen.png",
+    "asset": "assets/objects/laptop-open.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 120610
+  },
+  {
+    "original": "RecipeBookClosed(1).png",
+    "asset": "assets/objects/recipe-closed.webp",
+    "category": "objects",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 411916
+  },
+  {
+    "original": "RecipeBookHalfOpen.png",
+    "asset": "assets/objects/recipe-half.webp",
+    "category": "objects",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 307404
+  },
+  {
+    "original": "RecipeBookOpen.png",
+    "asset": "assets/objects/recipe-open.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 491764
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "lobby": {
+    "panel": "ElevatorButton.png",
+    "board": "NoticeBoard.png",
+    "mailboxes": "lobby-mailboxes-closed(1).png",
+    "mailbox-open": "lobby-mailbox-open(1).png",
+    "botanical": "lobby-envelope-botanical(1).png",
+    "airmail": "lobby-envelope-airmail(1).png",
+    "wax": "lobby-envelope-wax-seal(1).png",
+    "parcel": "lobby-parcel(1).png",
+    "newspaper": "lobby-newspaper(1).png"
+  },
+  "objects": {
+    "laptop-closed": "ComputerClosed.png",
+    "laptop-open": "ComputerBlackScreen.png",
+    "recipe-closed": "RecipeBookClosed(1).png",
+    "recipe-half": "RecipeBookHalfOpen.png",
+    "recipe-open": "RecipeBookOpen.png"
+  }
+}

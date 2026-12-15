@@ -460,7 +460,7 @@ window.layerOrder=['paw','circle','orbitA','orbitB','particleA','particleB'];
 window.extraElements=[];
 let extraCounter=0, history=[],future=[],favorites=[];
 const snapshot=()=>JSON.stringify({state,visibleParts,backgroundColor,layerOrder,extraElements,index,patchSilhouette:window.patchSilhouette||null});
-function restoreSnapshot(raw){const v=JSON.parse(raw);window.patchSilhouette=v.patchSilhouette||null;state={...defaults,...v.state};window.visibleParts={...v.visibleParts};backgroundColor=v.backgroundColor;window.layerOrder=[...v.layerOrder];window.extraElements=(v.extraElements||[]).map(x=>({...x}));index=v.index||1;selected=null;renderLibrary();renderLayers();renderExtras();draw();refreshSelectionFrame();renderSelectionControls();document.getElementById('variation').textContent='VARIATION / '+String(index).padStart(3,'0')}
+function restoreSnapshot(raw){const v=JSON.parse(raw);window.patchSilhouette=v.patchSilhouette||null;state={...defaults,...v.state};window.visibleParts={...v.visibleParts};backgroundColor=v.backgroundColor;window.layerOrder=[...v.layerOrder];window.extraElements=(v.extraElements||[]).map(x=>({...x}));index=v.index||1;selected=null;renderLibrary();renderLayers();renderExtras();draw();refreshSelectionFrame();renderSelectionControls();document.getElementById('variation').textContent=(window.patchSilhouette?.recipe?window.patchSilhouette.recipe.replace(/-/g,' ').toUpperCase():'VARIATION')+' / '+String(index).padStart(3,'0')}
 function checkpoint(){const v=snapshot();if(history.at(-1)!==v){history.push(v);if(history.length>70)history.shift()}future=[];historyButtons()}
 function historyButtons(){document.getElementById('undoBtn').disabled=!history.length;document.getElementById('redoBtn').disabled=!future.length}
 function undo(){if(!history.length)return;future.push(snapshot());restoreSnapshot(history.pop());historyButtons()}
@@ -658,7 +658,8 @@ canvas.addEventListener('pointermove',ev=>{if(!panning)return;ev.stopImmediatePr
 for(const name of ['pointerup','pointercancel'])canvas.addEventListener(name,ev=>{if(panning){ev.stopImmediatePropagation();panning=null}},true);
 const oldPos=pos;pos=function(ev){const r=canvas.getBoundingClientRect();return{x:(ev.clientX-r.left)*1050/r.width,y:(ev.clientY-r.top)*1050/r.height}};
 // Project files include groups, locks, favorites, and all original design data.
-const storageKey='baruch-mission-patch-v3';let saveTimer;
+const storageKey='baruch-mission-patch-reference-2026-v1';let saveTimer;
+ window.patchNeedsFreshDesign=true;
 function fullProject(){return {version:3,design:JSON.parse(snapshot()),groups,locks:{...locks},favorites,nextGroup,layout}}
 function scheduleSave(){clearTimeout(saveTimer);saveTimer=setTimeout(()=>{try{localStorage.setItem(storageKey,JSON.stringify(fullProject()));$('v3SaveStatus').textContent='Saved in this browser'}catch(e){$('v3SaveStatus').textContent='Local autosave unavailable'}},700)}
 const status=document.createElement('p');status.className='v3-note';status.id='v3SaveStatus';status.textContent='Autosave enabled';$('save').insertAdjacentElement('afterend',status);
@@ -666,7 +667,7 @@ const originalDraw3=draw;draw=function(){originalDraw3();scheduleSave()};
 function applyProject(v){if(v.design)restoreSnapshot(JSON.stringify(v.design));else if(v.state)restoreSnapshot(JSON.stringify(v));else throw Error('Invalid project');groups=Array.isArray(v.groups)?v.groups.filter(g=>Array.isArray(g.ids)):[];Object.keys(locks).forEach(k=>delete locks[k]);Object.assign(locks,v.locks||{});favorites=Array.isArray(v.favorites)?v.favorites:[];nextGroup=v.nextGroup||1;layout=v.layout||'centered';$('v3Layouts').querySelectorAll('button').forEach(b=>b.classList.toggle('active',b.dataset.layout===layout));renderLayers();renderFavorites();draw()}
 $('save').onclick=()=>download(new Blob([JSON.stringify(fullProject(),null,2)],{type:'application/json'}),'baruch-mission-patch-project.json');
 $('file').onchange=async ev=>{try{const v=JSON.parse(await ev.target.files[0].text());checkpoint();applyProject(v)}catch(e){alert('Could not import the project file.')}ev.target.value=''};
-try{const saved=localStorage.getItem(storageKey);if(saved)applyProject(JSON.parse(saved))}catch(e){console.warn('Autosave restore unavailable',e)}
+try{const saved=localStorage.getItem(storageKey);if(saved){applyProject(JSON.parse(saved));window.patchNeedsFreshDesign=false}}catch(e){console.warn('Autosave restore unavailable',e)}
 // SVG: orbit paths and particles are true vector; original embedded paw image is preserved unchanged.
 const svgButton=document.createElement('button');svgButton.id='v3SVG';svgButton.textContent='↓ Download Patch SVG';$('export').insertAdjacentElement('afterend',svgButton);
 function escapeXML(s){return String(s).replace(/&/g,'&amp;').replace(/"/g,'&quot;').replace(/</g,'&lt;')}
@@ -4910,6 +4911,18 @@ if(document.fonts && document.fonts.load){
     requestAnimationFrame(() => requestAnimationFrame(resetPreview));
   });
   resetPreview();
+})();
+</script>
+<script id="reference-design-autosave-upgrade">
+(() => {
+  function startFreshReferenceDesign(){
+    if (!window.patchNeedsFreshDesign) return;
+    if (!window.referencePatchRecipes || !window.studioEditorV6) return;
+    window.patchNeedsFreshDesign = false;
+    document.getElementById('generate').click();
+  }
+  // Wait until all generation and refinement handlers have been installed.
+  requestAnimationFrame(startFreshReferenceDesign);
 })();
 </script>
 </body></html>

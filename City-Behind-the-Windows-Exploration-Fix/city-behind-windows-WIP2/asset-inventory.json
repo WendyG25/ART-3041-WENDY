@@ -1,0 +1,767 @@
+[
+  {
+    "original": "GrandBuilding.png",
+    "asset": "assets/architecture/exterior.webp",
+    "category": "architecture",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 440828
+  },
+  {
+    "original": "GrandBuildingOpened.png",
+    "asset": "assets/architecture/dollhouse.webp",
+    "category": "architecture",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 439416
+  },
+  {
+    "original": "GrandBuildingCeiling.png",
+    "asset": "assets/architecture/rooftop.webp",
+    "category": "architecture",
+    "width": 1672,
+    "height": 941,
+    "bytes": 316388
+  },
+  {
+    "original": "GrandBuildingLobby.png",
+    "asset": "assets/architecture/lobby.webp",
+    "category": "architecture",
+    "width": 1672,
+    "height": 941,
+    "bytes": 369302
+  },
+  {
+    "original": "BakerInterior(1).png",
+    "asset": "assets/apartments/01-baker.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 341948
+  },
+  {
+    "original": "Baker.png",
+    "asset": "assets/residents/01-baker.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 121400
+  },
+  {
+    "original": "CollegeStudentInterior(1).png",
+    "asset": "assets/apartments/02-college-student.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 353774
+  },
+  {
+    "original": "CollegeStudent.png",
+    "asset": "assets/residents/02-college-student.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 118928
+  },
+  {
+    "original": "ArtistInterior(1).png",
+    "asset": "assets/apartments/03-visual-artist.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 458886
+  },
+  {
+    "original": "Artist(1).png",
+    "asset": "assets/residents/03-visual-artist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 204538
+  },
+  {
+    "original": "GraphicDesignerInterior(2).png",
+    "asset": "assets/apartments/04-graphic-designer.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 347058
+  },
+  {
+    "original": "GraphicDesigner.png",
+    "asset": "assets/residents/04-graphic-designer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 119032
+  },
+  {
+    "original": "AccoutantInterior(2).png",
+    "asset": "assets/apartments/05-accountant.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 301032
+  },
+  {
+    "original": "Accountant(1).png",
+    "asset": "assets/residents/05-accountant.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 77188
+  },
+  {
+    "original": "FloristInterior(1).png",
+    "asset": "assets/apartments/06-florist.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 435870
+  },
+  {
+    "original": "Florist.png",
+    "asset": "assets/residents/06-florist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 109246
+  },
+  {
+    "original": "MusicianInterior(1).png",
+    "asset": "assets/apartments/07-musician.webp",
+    "category": "apartment",
+    "width": 1671,
+    "height": 941,
+    "bytes": 395332
+  },
+  {
+    "original": "Musician.png",
+    "asset": "assets/residents/07-musician.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 107716
+  },
+  {
+    "original": "ArchitectInterior(2).png",
+    "asset": "assets/apartments/08-architect.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 941,
+    "bytes": 365260
+  },
+  {
+    "original": "Architect(1).png",
+    "asset": "assets/residents/08-architect.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 90130
+  },
+  {
+    "original": "PhotographerInterior(1).png",
+    "asset": "assets/apartments/09-street-photographer.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 422484
+  },
+  {
+    "original": "photographer.png",
+    "asset": "assets/residents/09-street-photographer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 93434
+  },
+  {
+    "original": "BotanistInterior(1).png",
+    "asset": "assets/apartments/10-botanist.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 415318
+  },
+  {
+    "original": "Botanist.png",
+    "asset": "assets/residents/10-botanist.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 108912
+  },
+  {
+    "original": "FashionDesignerInterior.png",
+    "asset": "assets/apartments/11-fashion-designer.webp",
+    "category": "apartment",
+    "width": 1670,
+    "height": 942,
+    "bytes": 410060
+  },
+  {
+    "original": "FashionDesigner.png",
+    "asset": "assets/residents/11-fashion-designer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 106060
+  },
+  {
+    "original": "WriterInterior.png",
+    "asset": "assets/apartments/12-writer.webp",
+    "category": "apartment",
+    "width": 1672,
+    "height": 941,
+    "bytes": 532994
+  },
+  {
+    "original": "Writer.png",
+    "asset": "assets/residents/12-writer.webp",
+    "category": "resident",
+    "width": 700,
+    "height": 1050,
+    "bytes": 98742
+  },
+  {
+    "original": "GraphicDesignerInterior(1).png",
+    "duplicate_of": "GraphicDesignerInterior(2).png",
+    "note": "Identical SHA-256; not duplicated in package."
+  },
+  {
+    "original": "ElevatorButton.png",
+    "asset": "assets/lobby/panel.webp",
+    "category": "lobby",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 270268
+  },
+  {
+    "original": "NoticeBoard.png",
+    "asset": "assets/lobby/board.webp",
+    "category": "lobby",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 443594
+  },
+  {
+    "original": "lobby-mailboxes-closed(1).png",
+    "asset": "assets/lobby/mailboxes.webp",
+    "category": "lobby",
+    "width": 829,
+    "height": 689,
+    "bytes": 141866
+  },
+  {
+    "original": "lobby-mailbox-open(1).png",
+    "asset": "assets/lobby/mailbox-open.webp",
+    "category": "lobby",
+    "width": 596,
+    "height": 395,
+    "bytes": 61374
+  },
+  {
+    "original": "lobby-envelope-botanical(1).png",
+    "asset": "assets/lobby/botanical.webp",
+    "category": "lobby",
+    "width": 499,
+    "height": 310,
+    "bytes": 42442
+  },
+  {
+    "original": "lobby-envelope-airmail(1).png",
+    "asset": "assets/lobby/airmail.webp",
+    "category": "lobby",
+    "width": 506,
+    "height": 310,
+    "bytes": 46056
+  },
+  {
+    "original": "lobby-envelope-wax-seal(1).png",
+    "asset": "assets/lobby/wax.webp",
+    "category": "lobby",
+    "width": 467,
+    "height": 316,
+    "bytes": 40190
+  },
+  {
+    "original": "lobby-parcel(1).png",
+    "asset": "assets/lobby/parcel.webp",
+    "category": "lobby",
+    "width": 555,
+    "height": 433,
+    "bytes": 78662
+  },
+  {
+    "original": "lobby-newspaper(1).png",
+    "asset": "assets/lobby/newspaper.webp",
+    "category": "lobby",
+    "width": 746,
+    "height": 414,
+    "bytes": 93406
+  },
+  {
+    "original": "ComputerClosed.png",
+    "asset": "assets/objects/laptop-closed.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 132176
+  },
+  {
+    "original": "ComputerBlackScreen.png",
+    "asset": "assets/objects/laptop-open.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 120610
+  },
+  {
+    "original": "RecipeBookClosed(1).png",
+    "asset": "assets/objects/recipe-closed.webp",
+    "category": "objects",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 411916
+  },
+  {
+    "original": "RecipeBookHalfOpen.png",
+    "asset": "assets/objects/recipe-half.webp",
+    "category": "objects",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 307404
+  },
+  {
+    "original": "RecipeBookOpen.png",
+    "asset": "assets/objects/recipe-open.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 491764
+  },
+  {
+    "original": "Dress3.png",
+    "asset": "assets/objects/dressLavender.webp",
+    "category": "objects",
+    "width": 833,
+    "height": 1250,
+    "bytes": 169608
+  },
+  {
+    "original": "Dress2.png",
+    "asset": "assets/objects/dressGold.webp",
+    "category": "objects",
+    "width": 833,
+    "height": 1250,
+    "bytes": 159976
+  },
+  {
+    "original": "Dress1.png",
+    "asset": "assets/objects/dressRose.webp",
+    "category": "objects",
+    "width": 833,
+    "height": 1250,
+    "bytes": 152990
+  },
+  {
+    "original": "Mannequin.png",
+    "asset": "assets/objects/mannequin.webp",
+    "category": "objects",
+    "width": 625,
+    "height": 1250,
+    "bytes": 89380
+  },
+  {
+    "original": "PlantSpecimen3.png",
+    "asset": "assets/objects/specimen3.webp",
+    "category": "objects",
+    "width": 937,
+    "height": 1250,
+    "bytes": 202618
+  },
+  {
+    "original": "PlantSpecimen2.png",
+    "asset": "assets/objects/specimen2.webp",
+    "category": "objects",
+    "width": 937,
+    "height": 1250,
+    "bytes": 226202
+  },
+  {
+    "original": "PlantSpecimen1.png",
+    "asset": "assets/objects/specimen1.webp",
+    "category": "objects",
+    "width": 937,
+    "height": 1250,
+    "bytes": 348578
+  },
+  {
+    "original": "Plant3.png",
+    "asset": "assets/objects/plantLavender.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 1042,
+    "bytes": 228436
+  },
+  {
+    "original": "Plant2.png",
+    "asset": "assets/objects/plantPink.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 1067,
+    "bytes": 245500
+  },
+  {
+    "original": "Plant1.png",
+    "asset": "assets/objects/plantBuds.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 1096,
+    "bytes": 217534
+  },
+  {
+    "original": "Plant.png",
+    "asset": "assets/objects/plantSeed.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 1137,
+    "bytes": 160598
+  },
+  {
+    "original": "MagnifyingGlass.png",
+    "asset": "assets/objects/magnifier.webp",
+    "category": "objects",
+    "width": 1200,
+    "height": 1000,
+    "bytes": 56148
+  },
+  {
+    "original": "PlantJournalOpen.png",
+    "asset": "assets/objects/plantJournalOpen.webp",
+    "category": "objects",
+    "width": 1200,
+    "height": 1000,
+    "bytes": 81256
+  },
+  {
+    "original": "PlantJournal.png",
+    "asset": "assets/objects/plantJournal.webp",
+    "category": "objects",
+    "width": 1200,
+    "height": 1000,
+    "bytes": 96130
+  },
+  {
+    "original": "WateringCanTilted.png",
+    "asset": "assets/objects/wateringTilt.webp",
+    "category": "objects",
+    "width": 1200,
+    "height": 1000,
+    "bytes": 100396
+  },
+  {
+    "original": "Wateringcan.png",
+    "asset": "assets/objects/wateringCan.webp",
+    "category": "objects",
+    "width": 1200,
+    "height": 1000,
+    "bytes": 88386
+  },
+  {
+    "original": "Photographerlaptop.png",
+    "asset": "assets/objects/photoLaptop.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 939,
+    "bytes": 218052
+  },
+  {
+    "original": "Photograph6.png",
+    "asset": "assets/objects/photo6.webp",
+    "category": "objects",
+    "width": 1250,
+    "height": 833,
+    "bytes": 142324
+  },
+  {
+    "original": "Typewriter.png",
+    "asset": "assets/objects/typewriter.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 788,
+    "bytes": 172612
+  },
+  {
+    "original": "Teacup.png",
+    "asset": "assets/objects/teacup.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 700,
+    "bytes": 72776
+  },
+  {
+    "original": "Ribbon.png",
+    "asset": "assets/objects/ribbon.webp",
+    "category": "objects",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 152488
+  },
+  {
+    "original": "Earring.png",
+    "asset": "assets/objects/earring.webp",
+    "category": "objects",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 139912
+  },
+  {
+    "original": "Necklace.png",
+    "asset": "assets/objects/necklace.webp",
+    "category": "objects",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 97022
+  },
+  {
+    "original": "JewelryBoxOpen.png",
+    "asset": "assets/objects/jewelryBoxOpen.webp",
+    "category": "objects",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 177668
+  },
+  {
+    "original": "JewelryBox.png",
+    "asset": "assets/objects/jewelryBox.webp",
+    "category": "objects",
+    "width": 1024,
+    "height": 1024,
+    "bytes": 140022
+  },
+  {
+    "original": "DesignBookOpen.png",
+    "asset": "assets/objects/designBookOpen.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 167342
+  },
+  {
+    "original": "DesignBook.png",
+    "asset": "assets/objects/designBook.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 210616
+  },
+  {
+    "original": "SewingMachineInWork.png",
+    "asset": "assets/objects/sewingMachineInWork.webp",
+    "category": "objects",
+    "width": 820,
+    "height": 620,
+    "bytes": 87680
+  },
+  {
+    "original": "SewingMachineFabric.png",
+    "asset": "assets/objects/sewingMachineFabric.webp",
+    "category": "objects",
+    "width": 820,
+    "height": 620,
+    "bytes": 87582
+  },
+  {
+    "original": "SewingMachine.png",
+    "asset": "assets/objects/sewingMachine.webp",
+    "category": "objects",
+    "width": 820,
+    "height": 620,
+    "bytes": 80900
+  },
+  {
+    "original": "Fabric1.png",
+    "asset": "assets/objects/fabric1.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 284776
+  },
+  {
+    "original": "Fabric2.png",
+    "asset": "assets/objects/fabric2.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 254322
+  },
+  {
+    "original": "Fabric3.png",
+    "asset": "assets/objects/fabric3.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 223086
+  },
+  {
+    "original": "Fabric4.png",
+    "asset": "assets/objects/fabric4.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 229150
+  },
+  {
+    "original": "Fabric5.png",
+    "asset": "assets/objects/fabric5.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 255718
+  },
+  {
+    "original": "Fabric6.png",
+    "asset": "assets/objects/fabric6.webp",
+    "category": "objects",
+    "width": 1050,
+    "height": 1050,
+    "bytes": 254824
+  },
+  {
+    "original": "BookOpen.png",
+    "asset": "assets/objects/writerBookOpen.webp",
+    "category": "objects",
+    "width": 1600,
+    "height": 800,
+    "bytes": 339316
+  },
+  {
+    "original": "BookFlip.png",
+    "asset": "assets/objects/writerBookFlip.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 300078
+  },
+  {
+    "original": "Book.png",
+    "asset": "assets/objects/writerBook.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 295552
+  },
+  {
+    "original": "LetterOpen.png",
+    "asset": "assets/objects/writerLetterOpen.webp",
+    "category": "objects",
+    "width": 1402,
+    "height": 1122,
+    "bytes": 179908
+  },
+  {
+    "original": "Letter.png",
+    "asset": "assets/objects/writerLetter.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 261444
+  },
+  {
+    "original": "LetterSealed.png",
+    "asset": "assets/objects/writerLetterSealed.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 207476
+  },
+  {
+    "original": "TypewriterWithPaper.png",
+    "asset": "assets/objects/typewriterPaper.webp",
+    "category": "objects",
+    "width": 1448,
+    "height": 1086,
+    "bytes": 268182
+  },
+  {
+    "original": "Teacup1.png",
+    "asset": "assets/objects/writerTeaEmpty.webp",
+    "category": "objects",
+    "width": 1536,
+    "height": 1024,
+    "bytes": 117694
+  },
+  {
+    "original": "RooftopTeaCupFull.png",
+    "asset": "assets/objects/rooftop-teacup-full.png",
+    "category": "object",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1459212
+  },
+  {
+    "original": "RooftopTeaCupEmpty.png",
+    "asset": "assets/objects/rooftop-teacup-empty.png",
+    "category": "object",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1475339
+  },
+  {
+    "original": "RooftopTeaTray.png",
+    "asset": "assets/objects/rooftop-tray.png",
+    "category": "object",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1434085
+  },
+  {
+    "original": "RooftopTeapot.png",
+    "asset": "assets/objects/rooftop-teapot.png",
+    "category": "object",
+    "width": 1254,
+    "height": 1254,
+    "bytes": 1620144
+  },
+  {
+    "original": "RooftopJasmineGreen.png",
+    "asset": "assets/objects/rooftop-jasmine-green.png",
+    "category": "object",
+    "width": 1137,
+    "height": 1383,
+    "bytes": 1658725
+  },
+  {
+    "original": "RooftopJasmineBloom.png",
+    "asset": "assets/objects/rooftop-jasmine-bloom.png",
+    "category": "object",
+    "width": 1297,
+    "height": 1212,
+    "bytes": 1349586
+  },
+  {
+    "original": "RooftopGeraniumBloom.png",
+    "asset": "assets/objects/rooftop-geranium-bloom.png",
+    "category": "object",
+    "width": 1195,
+    "height": 1316,
+    "bytes": 1877000
+  },
+  {
+    "original": "RooftopLanternLit.png",
+    "asset": "assets/objects/rooftop-lantern-lit.png",
+    "category": "object",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1490883
+  },
+  {
+    "original": "RooftopLanternUnlit.png",
+    "asset": "assets/objects/rooftop-lantern-unlit.png",
+    "category": "object",
+    "width": 1024,
+    "height": 1536,
+    "bytes": 1359671
+  }
+]

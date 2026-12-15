@@ -1,0 +1,31 @@
+{
+  "lobby": {
+    "panel": "ElevatorButton.png",
+    "board": "NoticeBoard.png",
+    "mailboxes": "lobby-mailboxes-closed(1).png",
+    "mailbox-open": "lobby-mailbox-open(1).png",
+    "botanical": "lobby-envelope-botanical(1).png",
+    "airmail": "lobby-envelope-airmail(1).png",
+    "wax": "lobby-envelope-wax-seal(1).png",
+    "parcel": "lobby-parcel(1).png",
+    "newspaper": "lobby-newspaper(1).png"
+  },
+  "objects": {
+    "laptop-closed": "ComputerClosed.png",
+    "laptop-open": "ComputerBlackScreen.png",
+    "recipe-closed": "RecipeBookClosed(1).png",
+    "recipe-half": "RecipeBookHalfOpen.png",
+    "recipe-open": "RecipeBookOpen.png"
+  },
+  "rooftop": {
+    "teacup-full": "rooftop-teacup-full.png",
+    "teacup-empty": "rooftop-teacup-empty.png",
+    "tray": "rooftop-tray.png",
+    "teapot": "rooftop-teapot.png",
+    "jasmine-green": "rooftop-jasmine-green.png",
+    "jasmine-bloom": "rooftop-jasmine-bloom.png",
+    "geranium-bloom": "rooftop-geranium-bloom.png",
+    "lantern-lit": "rooftop-lantern-lit.png",
+    "lantern-unlit": "rooftop-lantern-unlit.png"
+  }
+}
